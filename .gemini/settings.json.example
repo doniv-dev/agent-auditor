@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "agent-auditor": {
+      "command": "uv",
+      "args": ["run", "python", "app/mcp_server.py"],
+      "cwd": ".",
+      "trust": true
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "agent-auditor": {
+      "type": "local",
+      "command": ["uv", "run", "python", "app/mcp_server.py"],
+      "cwd": ".",
+      "enabled": true
+    }
+  }
+}
